@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "bantracker",
+  "version": "${version}",
+  "name": "Ban Tracker",
+  "description": "Zeigt in der Serverliste an, auf welchen Servern du gebannt bist (rot, Schloss, Restdauer).",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.bantracker.BanTracker"]
+  },
+  "mixins": [
+    { "config": "bantracker.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
